@@ -4,7 +4,7 @@ Clon de Minecraft escrito en **Rust** y compilado a **WebAssembly**, con render 
 
 ▶ **Jugar:** https://alexitous.github.io/bloques-rust/
 
-Es la versión en Rust de [bloques-asm](https://github.com/alexitous/bloques-asm), que estaba escrito a mano en ensamblador wasm. Va igual de rápido con la mitad de líneas, y el mundo es 4 veces más grande (256×256×64).
+Es la versión en Rust de [bloques-asm](https://github.com/alexitous/bloques-asm), que estaba escrito a mano en ensamblador wasm. Va igual de rápido y es mucho más legible y fácil de ampliar. El mundo es 4 veces más grande (256×256×64).
 
 Todo el juego está en [`src/lib.rs`](src/lib.rs):
 
